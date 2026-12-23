@@ -2,6 +2,8 @@
 
 Type a one-line video idea, and the agent turns it into a ready-to-use prompt for the video model that fits it best (Seedance, Kling or Wan), plus a reusable `{subject}` template. A separate critic scores every draft against a rubric and the model's prompting guide, and the code forces rewrites until the prompt is good.
 
+![The critic sends the first draft back with 8.7 and passes the second one with 10](docs/critic.jpg)
+
 A prototype built in a day to learn agent design. It is not used in production.
 
 Model versions updated: 27 Nov 2026 (Seedance 2.5, Kling 4.0, Wan 3.0).
